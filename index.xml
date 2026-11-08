@@ -6,8 +6,15 @@
     <description>Recent content in home on Gustav Jansson</description>
     <generator>Hugo</generator>
     <language>en</language>
-    <lastBuildDate>Sun, 01 Nov 2026 22:21:11 +0100</lastBuildDate>
+    <lastBuildDate>Sun, 08 Nov 2026 22:58:35 +0100</lastBuildDate>
     <atom:link href="https://madeso.github.io/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Week 45</title>
+      <link>https://madeso.github.io/devlog/2026/45/</link>
+      <pubDate>Sun, 08 Nov 2026 22:58:35 +0100</pubDate>
+      <guid>https://madeso.github.io/devlog/2026/45/</guid>
+      <description>&lt;p&gt;This week I just continued on tweaking the ui for euphoria and fixing various clang-tidy warnings. I&amp;rsquo;m finally getting close to completing the intiial pass of the ui and can continue on actual game/engine tech.&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Week 44</title>
       <link>https://madeso.github.io/devlog/2026/44/</link>
